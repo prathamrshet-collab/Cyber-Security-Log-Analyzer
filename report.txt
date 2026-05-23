@@ -1,0 +1,71 @@
+====================================================
+        CYBER SECURITY ANALYSIS REPORT
+====================================================
+
+Report Generated : 2026-05-23 15:55:16.528685
+
+---------------- SYSTEM SUMMARY -------------------
+INFO Logs      : 8
+WARNING Logs   : 6
+ERROR Logs     : 9
+ALERT Logs     : 9
+THREAT Logs    : 8
+
+---------------- SYSTEM STATUS --------------------
+Overall Threat Level : CRITICAL RISK
+
+---------------- WARNING LOGS ---------------------
+2026-05-22 07:13:44 WARNING CPU usage exceeded 90%
+2026-05-22 07:18:55 WARNING Disk usage exceeded threshold
+2026-05-22 07:23:05 WARNING SSL certificate expires in 3 days
+2026-05-22 07:28:33 WARNING High memory utilization detected
+2026-05-22 07:35:01 WARNING Temporary storage reaching maximum capacity
+2026-05-22 07:43:27 WARNING Backup storage almost full
+
+---------------- ERROR LOGS -----------------------
+2026-05-22 07:14:20 ERROR Database connection timeout
+2026-05-22 07:17:09 ERROR Unauthorized admin access attempt
+2026-05-22 07:22:17 ERROR API gateway authentication failure
+2026-05-22 07:26:51 ERROR Failed password reset token validation
+2026-05-22 07:30:22 ERROR Payment gateway response timeout
+2026-05-22 07:34:26 ERROR Network packet corruption detected
+2026-05-22 07:38:47 ERROR Cloud synchronization failure
+2026-05-22 07:42:18 ERROR Critical server process crashed unexpectedly
+2026-05-22 07:47:12 ERROR DNS resolution failure detected
+
+---------------- ALERT LOGS -----------------------
+2026-05-22 07:15:11 ALERT Multiple failed login attempts detected from IP 203.45.67.89
+2026-05-22 07:19:31 ALERT Firewall blocked suspicious inbound traffic from IP 45.33.22.10
+2026-05-22 07:24:28 ALERT DDOS attack suspected from multiple IP addresses
+2026-05-22 07:29:08 ALERT Unauthorized USB device connected to server
+2026-05-22 07:33:09 ALERT VPN login from blacklisted country
+2026-05-22 07:37:29 ALERT Suspicious outbound traffic identified
+2026-05-22 07:41:35 ALERT Intrusion Detection System triggered
+2026-05-22 07:45:30 ALERT Data exfiltration behavior identified
+2026-05-22 07:49:21 ALERT Multiple geographic login anomalies detected
+
+---------------- THREAT LOGS ----------------------
+2026-05-22 07:15:48 THREAT SQL Injection attempt blocked on /login endpoint
+2026-05-22 07:21:50 THREAT Malware signature detected in uploaded file
+2026-05-22 07:27:12 THREAT Brute force attack detected against admin panel
+2026-05-22 07:31:15 THREAT Remote code execution attempt blocked
+2026-05-22 07:36:14 THREAT Ransomware-like file encryption activity detected
+2026-05-22 07:40:11 THREAT Cross-site scripting (XSS) attack blocked
+2026-05-22 07:44:16 THREAT Unauthorized privilege escalation attempt detected
+2026-05-22 07:48:45 THREAT Botnet communication attempt blocked
+
+------------ COMMON SECURITY TERMS ----------------
+2026-05-22 : 8 times
+THREAT : 8 times
+attempt : 4 times
+blocked : 4 times
+detected : 4 times
+file : 2 times
+attack : 2 times
+07:15:48 : 1 times
+SQL : 1 times
+Injection : 1 times
+
+====================================================
+      ANALYSIS COMPLETED SUCCESSFULLY
+====================================================
